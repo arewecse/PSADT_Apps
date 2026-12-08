@@ -1,5 +1,5 @@
 param(
-    [string]$MinimumVersion = '15.83.7',
+    [string]$MinimumVersion = '15.84.7',
     [bool]$EnforceMinimumVersion = $true
 )
 

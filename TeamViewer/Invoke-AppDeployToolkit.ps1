@@ -90,7 +90,7 @@ $adtSession = @{
     # App variables.
     AppVendor = 'TeamViewer'
     AppName = 'TeamViewer Host'
-    AppVersion = '15.83.7'
+    AppVersion = '15.84.7'
     AppArch = 'x64'
     AppLang = 'EN'
     AppRevision = '01'
@@ -100,7 +100,7 @@ $adtSession = @{
         @{ Name = 'TeamViewer'; Description = 'TeamViewer' }
     )
     AppScriptVersion = '2.0.0'
-    AppScriptDate = '2026-11-20'
+    AppScriptDate = '2026-12-07'
     AppScriptAuthor = 'EUC Team'
     RequireAdmin = $true
 

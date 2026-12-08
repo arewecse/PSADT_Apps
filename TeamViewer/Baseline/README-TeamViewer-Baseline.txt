@@ -44,7 +44,7 @@ SCCM setup
 
 Order of operations
 -------------------
-- Deploy the TeamViewer application first (installs/upgrades to 15.83.7, resets cloned devices, assigns).
+- Deploy the TeamViewer application first (installs/upgrades to 15.84.7, resets cloned devices, assigns).
 - The baseline then sweeps up any device that is installed but still unassigned.
 
 Intune equivalent
